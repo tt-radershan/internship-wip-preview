@@ -117,20 +117,20 @@ Message wording is up to you. A file-level message must name the missing or dupl
 
 ### Monday-to-Friday schedule
 
-The release email gives the dates and deadline times. Use the same PR throughout.
+The assignment runs from **Monday 21 December to Friday 25 December 2026**. The Wednesday, Thursday and Friday checkpoints are each due by **11:59 pm Sri Lanka time (SLST, UTC+05:30)** on that day. Use the same PR throughout.
 
 You can start as soon as you receive the brief, but post your plan before you start building. The plan is due by the Wednesday checkpoint at the latest.
 
 | Checkpoint | What to submit |
 |---|---|
-| **Monday · Brief released** | This brief is released. Before the Wednesday checkpoint, create your private repository from the template, add `tt-radershan` as a collaborator (see [Set up your repository](#set-up-your-repository)) and confirm you can run the starter (see `README.md`). |
-| **Wednesday · Plan** | Create a branch and open a draft PR against `main` in your own repository. Include a short plan covering what you will deliver, what you will build first, one assumption or question, and how you will verify the result. A plan-only commit is enough to open the PR. Continue once you have posted it. |
-| **Thursday · Working slice** | Push an update to the same PR showing one supplied workbook flowing from upload through the API to the preview. Add a brief note on what works, what remains, and one decision about what to prioritise. If you are blocked, say what you tried, the impact and your next step. |
-| **Friday · Final handoff** | Mark the same PR ready for review. Include run instructions, verification results, the AI decision log, a time log, and any unfinished work with its impact and next step. Share the PR link through the channel named in the release email. Stop when you reach the five-hour budget and submit what you have. |
+| **Monday 21 Dec · Brief released** | This brief is released. Before the Wednesday checkpoint, create your private repository from the template, add `tt-radershan` as a collaborator (see [Set up your repository](#set-up-your-repository)) and confirm you can run the starter (see `README.md`). |
+| **Wednesday 23 Dec · Plan** (due 11:59 pm SLST) | Create a branch and open a draft PR against `main` in your own repository. Include a short plan covering what you will deliver, what you will build first, one assumption or question, and how you will verify the result. A plan-only commit is enough to open the PR. Continue once you have posted it. |
+| **Thursday 24 Dec · Working slice** (due 11:59 pm SLST) | Push an update to the same PR showing one supplied workbook flowing from upload through the API to the preview. Add a brief note on what works, what remains, and one decision about what to prioritise. If you are blocked, say what you tried, the impact and your next step. |
+| **Friday 25 Dec · Final handoff** (due 11:59 pm SLST) | Mark the same PR ready for review. Include run instructions, verification results, the AI decision log, a time log, and any unfinished work with its impact and next step. Share the PR link through the channel named in the release email. Stop when you reach the five-hour budget and submit what you have. |
 
 **Time log:** a short table of your work sessions (date, duration, what you did), counting everything after setup. Honest totals are valued over long ones. Working past the budget does not raise your score.
 
-**Questions:** ask product questions as a comment on your draft PR, and mention `@tt-radershan` so it reaches us. You can open it early, before the plan is finished. We reply on the same working day (Singapore time). If you are waiting for an answer, write down your assumption and keep going. For access or setup problems, use the contact in the release email.
+**Questions:** ask product questions as a comment on your draft PR, and mention `@tt-radershan` so it reaches us. You can open it early, before the plan is finished. We reply on the same working day (Sri Lanka time). Friday 25 December is a public holiday and we won't answer questions that day, so ask by Thursday 24 December. If you are waiting for an answer, write down your assumption and keep going. For access or setup problems, use the contact in the release email.
 
 ### Working with AI
 
