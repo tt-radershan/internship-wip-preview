@@ -38,7 +38,7 @@ The starter is published as a template at <https://github.com/tt-radershan/inter
 4. Clone your repository, create a branch (for example `submission`) and do all your work on it. Your PR goes from that branch into `main` **of your own repository**.
 5. Send your repository URL through the channel named in the release email, so we can confirm we have access.
 
-With the GitHub CLI, steps 2 and 3 are (replace `<you>` with your GitHub username):
+With the GitHub CLI, steps 2 and 3 are (replace `<you>` with your GitHub username). The first command also clones your repository for step 4:
 
 ```bash
 gh repo create internship-wip-preview --private --template tt-radershan/internship-wip-preview --clone
@@ -113,7 +113,7 @@ Example:
 { "message": "Missing required column: Batch Weight (kg)." }
 ```
 
-Message wording is up to you. A file-level message must name the missing or duplicated header.
+Message wording is up to you. A file-level message must name the missing or duplicated header, or the missing `WIP` worksheet.
 
 ### Monday-to-Friday schedule
 

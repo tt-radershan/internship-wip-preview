@@ -37,7 +37,8 @@ async def preview_wip_import(file: UploadFile | None = File(default=None)) -> JS
 
     TODO (candidate): parse the `WIP` worksheet, validate the rows, and return
     the preview response. Return HTTP 400 with {"message": ...} for an absent
-    or unreadable file, a missing `WIP` worksheet, or a missing required header.
+    or unreadable file, a missing `WIP` worksheet, or a missing or duplicated
+    required header.
     """
     return JSONResponse(
         status_code=501,
