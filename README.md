@@ -1,4 +1,4 @@
-# TexTune internship · WIP import preview (starter)
+# ThermoTune internship · WIP import preview (starter)
 
 Starter project for the dyehouse WIP import preview assignment. Read [ASSIGNMENT.md](ASSIGNMENT.md) first. Its API contract and workbook rules are the source of truth.
 

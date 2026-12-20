@@ -1,4 +1,4 @@
-# TexTune software engineering internship assignment
+# ThermoTune software engineering internship assignment
 
 ## Build a dyehouse WIP import preview
 
@@ -12,7 +12,7 @@ A dyehouse planner receives an Excel workbook listing work in progress (WIP). Be
 
 Build a local web preview for this workflow. The planner should be able to select one workbook, see how many rows passed or failed, and find the errors in the original sheet. Your component will use the same input and output contract that TexTune can later build on when it adds a confirmation step.
 
-### What TexTune provides
+### What ThermoTune provides
 
 The starter repository includes:
 
@@ -25,7 +25,7 @@ Build on the supplied frontend and backend. You decide how to divide the work, h
 
 ### Set up your repository
 
-The starter is published as a template at <https://github.com/tt-radershan/internship-wip-preview>. Make your own **private** copy of it and do all your work there, so that only you and the TexTune reviewers can see your code and your PR.
+The starter is published as a template at <https://github.com/tt-radershan/internship-wip-preview>. Make your own **private** copy of it and do all your work there, so that only you and the ThermoTune reviewers can see your code and your PR.
 
 1. Sign in to GitHub (a free personal account is fine).
 2. Open the template and choose **Use this template → Create a new repository**. Set:
